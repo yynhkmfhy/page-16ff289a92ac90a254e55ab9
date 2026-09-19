@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "d2cab24b47ce671a72aef7b5",
+  "owner": "yynhkmfhy",
+  "repo": "page-16ff289a92ac90a254e55ab9",
+  "title": "clash verge免费节点订阅",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "16ff289a92ac90a254e55ab9",
+      "a": "厘米云(CmCloud)",
+      "b": "clash verge免费节点订阅",
+      "entity": "厘米云(CmCloud)",
+      "brand": "clash verge免费节点订阅",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "49c30257fe4fab24c7e0e8a5b0a4fdc59eadd4d835682b765f2f4810ac8259f7",
+      "content": {
+        "primary_entity": "厘米云(CmCloud)",
+        "keyword1": "厘米云(CmCloud)",
+        "keyword2": "clash verge免费节点订阅",
+        "content": {
+          "AI_CLIENTS_INTRO": "选择客户端时看设备类型与订阅格式，再按客户端文档导入配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "按设备数量与月流量需求挑选套餐，完成订阅配置后即可使用。",
+          "AI_CLOSING_TITLE": "选对套餐，轻松连接",
+          "AI_DESCRIPTION": "，厘米云(CmCloud)提供基础版、旗舰版与团队版三档订阅，月流量从100GB到1000GB，设备数从3台到20台，适合个人日常浏览、流媒体观看与团队协作。选择时先确认常用设备数量与每月流量消耗，再对照套餐中的线路与支持服务，按客户端文档导入订阅即可开始使用。",
+          "AI_FEATURES_INTRO": "从设备数、流量和线路三个角度对比套餐，找到匹配日常使用的档位。",
+          "AI_FEATURES_TITLE": "套餐与服务特点",
+          "AI_FEATURE_TEXT_1": "基础版适合1至2人轻度使用，100GB流量覆盖日常浏览与短视频，3台设备可同时在线。",
+          "AI_FEATURE_TEXT_2": "旗舰版提供300GB流量与5台设备，IPLC专线适合游戏与高清流媒体，附优先工单支持。",
+          "AI_FEATURE_TEXT_3": "团队版面向多人协作，1000GB流量与20台设备，支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TITLE_1": "按设备数量选档",
+          "AI_FEATURE_TITLE_2": "看流量与线路需求",
+          "AI_FEATURE_TITLE_3": "团队场景更从容",
+          "AI_GUIDE_INTRO": "按选择服务、查看适配要求、导入订阅三步完成配置。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "厘米云(CmCloud)提供多档海外加速订阅，覆盖个人到团队使用场景。按设备数量与流量选套餐，参照客户端文档配置订阅，即可在常用设备上连接使用。",
+          "AI_HERO_SUBTITLE": "多档订阅，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人与团队",
+          "AI_HIGHLIGHT_2": "月流量100GB至1000GB",
+          "AI_HIGHLIGHT_3": "支持3台至20台设备在线",
+          "AI_PLANS_INTRO": "基础版¥15/月适合轻度使用，旗舰版¥35/月兼顾流量与专线，团队版¥85/月面向多设备协作。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量消耗，在基础版、旗舰版、团队版中选择一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备类型与订阅格式是否符合当前客户端。",
+          "AI_STEP_TEXT_3": "依照所选客户端的订阅导入文档，把订阅配置添加到设备并连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "厘米云订阅选择指南",
+          "AI_FAQ_ANSWER_1": "基础版每月15元，含100GB流量；旗舰版每月35元，含300GB流量并支持IPLC专线；团队版每月85元，含1000GB流量，适合多人多设备使用。",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备，旗舰版支持5台设备，团队版支持20台设备。可根据日常在线的手机、电脑与平板数量选择对应档位。",
+          "AI_FAQ_ANSWER_3": "可按月付费，也可按年付费。基础版年付150元，旗舰版年付350元，团队版年付850元，年付周期相对更划算。",
+          "AI_FAQ_ANSWER_4": "订阅地址导入客户端后，客户端会按当前网络情况选择可用节点。如需更换节点，可在客户端节点列表手动切换。",
+          "AI_FAQ_ANSWER_5": "团队版提供VIP专属高带宽节点与企业定制路由，并配有专属客户经理，适合小型团队或需要统一网络配置的场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "套餐价格和流量分别是多少？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备在线？",
+          "AI_FAQ_QUESTION_3": "支持按月或按年付费吗？",
+          "AI_FAQ_QUESTION_4": "如何在客户端切换节点？",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些使用场景？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "d4246b1feca53b9f716e741265fffe9a69983fc3bb63dacc9ccfa607bcfb4fc2",
+    "sitemap.xml": "7ddee9e6b65bbc8ef56306ed78de40cd194976ac820e44ea05e55e11b9ceb696",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "0bb021264f19305def1086bb4b63288a82efe7348cf19df62caf90a86734aa76"
+}
